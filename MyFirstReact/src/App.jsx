@@ -4,6 +4,7 @@
 //import Hello from "./hello";
 //import Button from "./Button";
 import Form from "./Form";
+import Counter from "./Counter";
 
 
 function App() {
@@ -17,7 +18,7 @@ function App() {
    
     </> */
     <>
-    <Form/>
+    <Counter/>
     </>
   );
 }
